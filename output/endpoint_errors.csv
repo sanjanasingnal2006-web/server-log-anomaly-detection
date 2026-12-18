@@ -1,0 +1,6 @@
+endpoint,errors
+/,1903
+/api/cart,1968
+/api/payment,1943
+/api/products,1955
+/login,1944
